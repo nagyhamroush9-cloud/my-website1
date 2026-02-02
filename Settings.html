@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="Css/main.css">
+    <link rel="stylesheet" href="Css/framework.css">
+    <link rel="stylesheet" href="../Css/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <title>Settings</title>
+</head>
+
+<body>
+    <div class="page d-flex">
+        <div class="sidebare bg-white p-relative">
+            <h3 class="p-relative mt-0 text-c ">Nagy</h3>
+            <ul>
+                <li><a class=" d-flex flex-center fs-14 c-black rad-6 p-10 mb-5" href="index.html">
+                        <i class="fa-regular fa-chart-bar fa-fw"></i>
+                        <span class="hide-mobile">Dashbord</span>
+                    </a>
+
+                </li>
+                <li><a class=" active d-flex flex-center fs-14 c-black rad-6 p-10" href="Settings.html">
+                        <i class="fa-solid fa-gear fa-fw"></i>
+                        <span class="hide-mobile">Settings</span>
+                    </a>
+
+                </li>
+                <li><a class="d-flex flex-center fs-14 c-black rad-6 p-10" href="Profile.html">
+                        <i class="fa-regular fa-user fa-fw"></i>
+                        <span class="hide-mobile">Profile</span>
+                    </a>
+
+                </li>
+                <li><a class="d-flex flex-center fs-14 c-black rad-6 p-10" href="projects.html">
+                        <i class="fa-solid fa-diagram-project fa-fw"></i>
+                        <span class="hide-mobile">Projects</span>
+                    </a>
+                </li>
+                <li><a class="d-flex flex-center fs-14 c-black rad-6 p-10" href="Courses.html">
+                        <i class="fa-solid fa-graduation-cap  fa-fw"></i>
+                        <span class="hide-mobile">Courses</span>
+                    </a>
+                </li>
+                <li><a class="d-flex flex-center fs-14 c-black rad-6 p-10" href="frinds.html">
+                        <i class="fa-solid fa-users fa-fw"></i>
+                        <span class="hide-mobile">Frinds</span>
+                    </a>
+                </li>
+                </li>
+                <li><a class="d-flex flex-center fs-14 c-black rad-6 p-10" href="Html/files.html">
+                        <i class="fa-regular fa-file fa-fw"></i>
+                        <span class="hide-mobile">Files</span>
+                    </a>
+                </li>
+                </li>
+                <li><a class="d-flex flex-center fs-14 c-black rad-6 p-10" href="Html/plans.html">
+                        <i class="fa-regular fa-credit-card fa-fw"></i>
+                        <span class="hide-mobile">Plans</span>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+        <div class="content w-full">
+            <div class="head bg-white p-10 flex-space-between ">
+                <div class="search p-relative ">
+                    <input class="p-10" type="search" placeholder="Type A keyword">
+                </div>
+
+                <div class="icon d-flex align-center ">
+                    <span class=" notification p-relative ">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                    </span>
+
+                    <img src="../images/avatar.png" alt="Avatar">
+                </div>
+            </div>
+            <!-- <label>
+                             <input class="toggle-checkbox" type="checkbox" checked>
+                                <div class="toggle-switch"></div>
+                            </label> -->
+
+            <h1 class="title p-relative">Settings</h1>
+            <div class="page-setting d-grid gap-20 m-20">
+                <!-- start control site -->
+                <div class="control-site bg-white p-20 rad-10 ">
+                    <h2 class="mt-0 mb-10 ">control site</h2>
+                    <p class="mt-0 mb-10 c-gray fs-14">Lorem, ipsiditate ut odio quisquam officia!</p>
+                    <div class="control-site flex-space-between">
+                        <div>
+                            <h2 class="fs-14 ">Switch control</h2>
+                            <p class="c-gray fs-13 mt-5 ">Close or open the website by toggle switch</p>
+
+                        </div>
+                        <div>
+                            <label>
+                                <input class="toggle-checkbox" type="checkbox" checked>
+                                <div class="toggle-switch"></div>
+                            </label>
+                        </div>
+
+                    </div>
+                    <textarea class="mt-10 w-full rad-6 p-10 fs-14 d-block area-control"
+                        placeholder="Control site content"></textarea>
+
+                </div>
+                <!-- end control site -->
+
+                <!-- start general info -->
+
+                <div class="General-Info bg-white p-20 rad-10 ">
+                    <h2 class="mt-0 mb-10 ">General Info</h2>
+                    <p class="mt-0 mb-10 c-gray fs-14 mb-20">Lorem, ipsiditate ut odio quisquam officia!</p>
+                    <div class="form ">
+                        <label for="frist">
+                            <span class="fs-14 c-gray mb-10 d-block">Frist Name</span>
+                            <input class="d-block border-ccc w-full rad-6 p-10 mb-20 fs-13" id="frist" type="text"
+                                placeholder="Frist Name">
+                        </label>
+                    </div>
+                    <div class="form ">
+                        <label for="last">
+                            <span class="fs-14 c-gray mb-10 d-block">Last Name</span>
+                            <input class="d-block border-ccc w-full rad-6 p-10 mb-20 fs-13" id="last" type="text"
+                                placeholder="Last Name">
+                        </label>
+                    </div>
+                    <div class="form ">
+                        <label for="Email">
+                            <span class="fs-14 c-gray mb-10 d-block">Email</span>
+                            <input class=" border-ccc w-full rad-6 p-10  fs-13 email" id="Email" type="email"
+                                value="exa@mple.sa" disabled>
+                        </label>
+                        <a class="c-blue ml-10 " href="#">Change</a>
+                    </div>
+
+
+                </div>
+
+                <!-- end general info -->
+
+                <!-- start control security -->
+                <div class="control-security bg-white p-20 rad-10 ">
+                    <h2 class="mt-0 mb-10 ">General Info</h2>
+                    <p class="mt-0 c-gray fs-14 mb-20">Control Security About Your Acount!</p>
+                    <div class=" box flex-space-between mt-10 mb-10 ">
+                        <div class="mb-10">
+                            <h3 class="fs-14 mt-0 mb-10">Password</h3>
+                            <p class="mt-0 c-gray  fs-13"> Last Change 12/1/2022</p>
+                        </div>
+
+                        <a class=" button btn-shape bg-blue  mb-10 c-white" href="#">Change</a>
+                    </div>
+
+                    <div class="box flex-space-between ">
+                        <div class="mt-10 mb-10">
+                            <h3 class="fs-14 mt-0 mb-10">Two-Factor Authantication</h3>
+                            <p class="mt-0 c-gray fs-13">Disable/Enable The Feature</p>
+                        </div>
+                        <div>
+                            <label>
+                                <input class="toggle-checkbox" type="checkbox" checked>
+                                <div class="toggle-switch"></div>
+                            </label>
+                        </div>
+
+                    </div>
+
+                    <div class=" box flex-space-between ">
+                        <div class="mt-10">
+                            <h3 class="fs-14 mt-0 mb-10">Devices</h3>
+                            <p class="mt-0 c-gray fs-13">Check Login Divices List</p>
+                        </div>
+                        <div class="">
+                            <a class=" button btn-shape bg-blue  c-white " href="#">Devices</a>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- end control security -->
+
+                <!-- start social info -->
+                <div class="social-info bg-white p-20 rad-10 ">
+                    <h2 class="mt-0 mb-10 ">Social Info</h2>
+                    <p class="mt-0 c-gray fs-14 mb-20"> Social Media Information!</p>
+
+                    <div class="social-boxs">
+                        <div class="boxs d-flex alian-center mb-20 ">
+                            <i class="fa-brands fa-twitter center-flex c-gray"></i>
+                            <input class="border-ccc w-full fs-13" type="text" placeholder="Twitter UserName">
+
+                        </div>
+
+                        <div class="boxs d-flex alian-center mb-20 ">
+                            <i class="fa-brands fa-square-facebook center-flex c-gray"></i>
+                            <input class="border-ccc w-full fs-13" type="text" placeholder="Twitter UserName">
+
+                        </div>
+
+                        <div class="boxs d-flex alian-center mb-20 ">
+                            <i class="fa-brands fa-youtube center-flex c-gray"></i>
+                            <input class="border-ccc w-full fs-13" type="text" placeholder="Twitter UserName">
+
+                        </div>
+
+                        <div class="boxs d-flex alian-center ">
+                            <i class="fa-brands fa-linkedin center-flex c-gray"></i>
+                            <input class="border-ccc w-full fs-13" type="text" placeholder="Twitter UserName">
+
+                        </div>
+
+                    </div>
+                </div>
+                <!-- end  social info -->
+
+                <!-- start widgets control -->
+                <div class="widgets-control bg-white p-20 rad-10 ">
+                    <h2 class="mt-0 mb-10 ">Widgets Control</h2>
+                    <p class="mt-0 c-gray fs-14 mb-20"> Social Media Information!</p>
+
+                    <div class="control d-flex align-center mb-20">
+                        <input checked type="checkbox" id="one">
+                        <label for="one">Quick Draft</label>
+                    </div>
+
+                    <div class=" control d-flex align-center mb-20">
+                        <input checked type="checkbox" id="two">
+                        <label for="two">yearly targets</label>
+                    </div>
+                    <div class=" control d-flex align-center mb-20">
+                        <input checked type="checkbox" id="three">
+                        <label for="three">Tickest statistic</label>
+                    </div>
+                    <div class=" control d-flex align-center mb-20">
+                        <input checked type="checkbox" id="four">
+                        <label for="four">Latest News</label>
+                    </div>
+                    <div class=" control d-flex align-center mb-20">
+                        <input type="checkbox" id="five">
+                        <label for="five">Last Tasks</label>
+                    </div>
+                    <div class=" control d-flex align-center mb-20">
+                        <input type="checkbox" id="sex">
+                        <label for="sex">Top iteams search</label>
+                    </div>
+                    <div class=" control d-flex align-center mb-20">
+                        <input checked type="checkbox" id="theven">
+                        <label for="theven">Latest Uploads</label>
+                    </div>
+
+
+                </div>
+                <!-- end widgets control -->
+
+                <!-- start server control -->
+                <div class="Backup-control bg-white p-20 rad-10 ">
+                    <h2 class="mt-0 mb-10 ">Backup Manager</h2>
+                    <p class="mt-0 c-gray fs-14 mb-20">Control Backup Time and Location</p>
+
+                    <div class="Backup d-flex align-center mb-20">
+                        <input checked type="radio" name="time" id="daily">
+                        <label for="daily">Dealy</label>
+                    </div>
+
+                    <div class=" Backup d-flex align-center mb-20">
+                        <input type="radio" name="time" id="weekly">
+                        <label for="weekly">Weekly</label>
+                    </div>
+                    <div class=" Backup d-flex align-center mb-20">
+                        <input type="radio" name="time" id="monthly">
+                        <label for="monthly">Monthly</label>
+                    </div>
+
+                    <div class="servers d-flex">
+
+                        <input type="radio" checked id="server-one" name="server">
+                        <div class=" mb-15 server rad-6 w-full  ">
+                            <label for="server-one" class=" d-block m-15 ">
+                                <i class="fa-solid fa-server d-block mb-10"></i>
+                                Nagy
+                            </label>
+                        </div>
+
+                        <input type="radio" id="server-two" name="server">
+                        <div class="w-full mb-15 server rad-6">
+                            <label for="server-two" class=" d-block m-15">
+                                <i class="fa-solid fa-server d-block mb-10"></i>
+                                Segma
+                            </label>
+                        </div>
+
+                        <input type="radio" id="server-three" name="server">
+                        <div class="w-full mb-15 server rad-6">
+                            <label for="server-three" class=" d-block m-15">
+                                <i class="fa-solid fa-server d-block mb-20"></i>
+                                Megaman
+                            </label>
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+                <!-- end server control -->
+
+
+            </div>
+
+
+
+</body>
+
+</html>
