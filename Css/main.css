@@ -1574,6 +1574,10 @@ p {
     transform: scaleY(1);
 }
 
+.frinds-page .link{
+    display: flex;
+        gap: 5px;
+}
 
 .frinds-page .icons {
     position: absolute;
