@@ -18,6 +18,7 @@ body {
     font-family: 'Open Sans', sans-serif;
     font-weight: 500px;
     margin: 0;
+    
 
 }
 
@@ -62,6 +63,9 @@ p {
 }
 
 /* start sidebare */
+.content{
+    overflow: hidden;
+}
 
 .sidebare {
     width: 250px;
@@ -262,7 +266,7 @@ p {
 
 @media (max-width:767px) {
     .wrapper {
-        grid-template-columns: minmax(200px, 1fr);
+        grid-template-columns: minmax(200px , 1fr);
         margin-left: 10px;
         margin-right: 10px;
         gap: 10px;
@@ -288,7 +292,6 @@ p {
     border-radius: 50%;
     margin-left: 20px;
     border: 2px solid white;
-
     padding: 2px;
     margin-top: -25px;
     box-shadow: 0 0 5px #ddd;
@@ -320,7 +323,7 @@ p {
 
     }
 
-    .welcome .body>div:not(last-child) {
+    .welcome .body>div:not(:last-child) {
         padding-bottom: 20px;
     }
 
@@ -1436,6 +1439,9 @@ p {
         gap: 10px;
         margin: 10px;
     }
+        .Courses-page .course {
+            margin: 10px 10px;
+        }
 }
 
 .Courses-page .course {
@@ -1534,6 +1540,9 @@ p {
         gap: 10px;
         margin: 10px;
     }
+        .frinds-page .frind{
+            margin: 10px 10px 0;
+        }
 }
 
 .frinds-page .frind::after,
