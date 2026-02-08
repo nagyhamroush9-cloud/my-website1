@@ -124,8 +124,11 @@ p {
     .sidebare {
         width: 58px;
         padding: 10px;
-
     }
+
+        .content {
+                overflow: hidden;
+            }
 
     .sidebare>h3 {
         font-size: 13px;
@@ -141,9 +144,9 @@ p {
     .sidebare ul li a span {
         display: none;
     }
-
-
 }
+
+
 
 /* end sidebare */
 
